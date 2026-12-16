@@ -38,7 +38,7 @@ function formatDate(date) {
 
   return `${day} ${hours}:${minutes}`;
 }
-    
+
 
 
 function searchCity(city) {
